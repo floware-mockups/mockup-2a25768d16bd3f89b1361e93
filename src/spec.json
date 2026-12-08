@@ -1,0 +1,255 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo degli arredi per aula, quantità e stato di conservazione, con riepiloghi e rilevazione dei nuovi beni.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "panoramica",
+      "title": "Panoramica inventario",
+      "description": "Riepilogo degli arredi registrati e delle condizioni rilevate nelle aule della Scuola Nubi.",
+      "metrics": [
+        {
+          "label": "Beni registrati",
+          "value": "148"
+        },
+        {
+          "label": "In buono stato",
+          "value": "112"
+        },
+        {
+          "label": "Da verificare",
+          "value": "24"
+        },
+        {
+          "label": "Da riparare",
+          "value": "12"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Banchi",
+          "Aula Lumo 1",
+          "18",
+          "Buono"
+        ],
+        [
+          "Sedie",
+          "Aula Lumo 1",
+          "20",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Vela 2",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Lavagne",
+          "Aula Vela 2",
+          "1",
+          "Buono"
+        ],
+        [
+          "Tavoli",
+          "Aula Nubi 3",
+          "4",
+          "Da riparare"
+        ],
+        [
+          "Sedie",
+          "Aula Nubi 3",
+          "16",
+          "Buono"
+        ],
+        [
+          "Scaffali",
+          "Aula Lumo 4",
+          "3",
+          "Da verificare"
+        ],
+        [
+          "Banchi",
+          "Aula Vela 5",
+          "15",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "arredi-per-aula",
+      "title": "Arredi per aula",
+      "description": "Elenco degli arredi suddivisi per aula per facilitare il controllo delle dotazioni.",
+      "metrics": [
+        {
+          "label": "Aule censite",
+          "value": "8"
+        },
+        {
+          "label": "Banchi",
+          "value": "54"
+        },
+        {
+          "label": "Sedie",
+          "value": "72"
+        }
+      ],
+      "columns": [
+        "Aula",
+        "Categoria",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Aula Lumo 1",
+          "Banchi",
+          "18",
+          "Buono"
+        ],
+        [
+          "Aula Lumo 1",
+          "Sedie",
+          "20",
+          "Buono"
+        ],
+        [
+          "Aula Lumo 1",
+          "Armadi",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Aula Vela 2",
+          "Banchi",
+          "15",
+          "Buono"
+        ],
+        [
+          "Aula Vela 2",
+          "Sedie",
+          "18",
+          "Da verificare"
+        ],
+        [
+          "Aula Vela 2",
+          "Lavagne",
+          "1",
+          "Buono"
+        ],
+        [
+          "Aula Nubi 3",
+          "Tavoli",
+          "4",
+          "Da riparare"
+        ],
+        [
+          "Aula Nubi 3",
+          "Sedie",
+          "16",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Aula",
+        "Categoria",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "condizioni-arredi",
+      "title": "Condizioni degli arredi",
+      "description": "Rilevazione degli arredi che richiedono attenzione o interventi di manutenzione.",
+      "metrics": [
+        {
+          "label": "Buono",
+          "value": "112"
+        },
+        {
+          "label": "Da verificare",
+          "value": "24"
+        },
+        {
+          "label": "Da riparare",
+          "value": "12"
+        }
+      ],
+      "columns": [
+        "Stato di conservazione",
+        "Categoria",
+        "Aula",
+        "Quantità"
+      ],
+      "rows": [
+        [
+          "Buono",
+          "Banchi",
+          "Aula Lumo 1",
+          "18"
+        ],
+        [
+          "Buono",
+          "Sedie",
+          "Aula Lumo 1",
+          "20"
+        ],
+        [
+          "Da verificare",
+          "Armadi",
+          "Aula Vela 2",
+          "2"
+        ],
+        [
+          "Buono",
+          "Lavagne",
+          "Aula Vela 2",
+          "1"
+        ],
+        [
+          "Da riparare",
+          "Tavoli",
+          "Aula Nubi 3",
+          "4"
+        ],
+        [
+          "Buono",
+          "Sedie",
+          "Aula Nubi 3",
+          "16"
+        ],
+        [
+          "Da verificare",
+          "Scaffali",
+          "Aula Lumo 4",
+          "3"
+        ],
+        [
+          "Buono",
+          "Banchi",
+          "Aula Vela 5",
+          "15"
+        ]
+      ],
+      "form": [
+        "Stato di conservazione",
+        "Categoria",
+        "Aula",
+        "Quantità"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
